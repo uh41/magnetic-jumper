@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="TiledJson">
+      <UniqueIdentifier>{39f9e47a-4218-42c0-84aa-71a2c200af15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TiledJson\ヘッダーファイル">
+      <UniqueIdentifier>{bcd18dfb-ab63-4de7-8759-2ec47fe11e66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TiledJson\ソースファイル">
+      <UniqueIdentifier>{b78a5337-25d9-4bd2-b841-f3246cc972cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene">
+      <UniqueIdentifier>{0d3895ea-5c9d-4d0c-a488-e6975fb9adff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\タイトル">
+      <UniqueIdentifier>{5a71ac4e-917e-457c-b8e6-7d69f8c7993e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\ロゴ">
+      <UniqueIdentifier>{1a216421-cbb8-45ea-b08d-163de1cc66ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\ゲームクリア">
+      <UniqueIdentifier>{0b3445bc-ee66-4de2-bcea-1f6c4ba084a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン">
+      <UniqueIdentifier>{0b6ef81c-93d7-41d2-afb4-7312eeba64b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メニュー">
+      <UniqueIdentifier>{03f1d1b7-80af-4c54-8465-1ddef0df503b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\中間シナリオ">
+      <UniqueIdentifier>{75484011-c933-42a7-a8ef-47ac6f114b42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\ゲームオーバー">
+      <UniqueIdentifier>{d609645b-8dc0-47ff-8529-9404d918d1c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\オープニングシナリオ">
+      <UniqueIdentifier>{e3056a86-735f-4cac-95fc-b2389c7b379b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\ステージクリア">
+      <UniqueIdentifier>{050fc8e1-534b-490a-af8b-08f60c20760a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン\数学">
+      <UniqueIdentifier>{68ccfa5f-d8e4-4401-81c8-03b6749b5331}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene">
+      <UniqueIdentifier>{9a0929ae-2524-4031-8f9f-b42ba8643646}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\タイトル">
+      <UniqueIdentifier>{249f840d-7b39-4b58-be6a-7a9003e4b16d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\ロゴ">
+      <UniqueIdentifier>{9136413b-7287-43ab-8ac7-30b6796e16b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\ゲームクリア">
+      <UniqueIdentifier>{f06044a0-84eb-4ecc-aa75-8c26b1557a21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン">
+      <UniqueIdentifier>{5cd266cf-021a-4347-b676-7335aacb2b73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン\数学">
+      <UniqueIdentifier>{f9a46f49-a467-440b-9468-4e8c6a68d5c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メニュー">
+      <UniqueIdentifier>{18ac7b77-60e1-4dfb-92dd-b7b475742427}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\中間シナリオ">
+      <UniqueIdentifier>{675a9df5-8af0-47a4-ba9d-347a4b3e06c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\ゲームオーバー">
+      <UniqueIdentifier>{bd8e7be8-0f83-4770-938b-156c1259bfbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\オープニングシナリオ">
+      <UniqueIdentifier>{87394821-a1f4-4088-b3a8-5d5fec97e6e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\ステージクリア">
+      <UniqueIdentifier>{a04aa49c-0f8d-4d39-9172-c824eec87ec6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン\プレイヤー">
+      <UniqueIdentifier>{e41a0dc6-1325-4290-a13d-59a13da984c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン\敵">
+      <UniqueIdentifier>{080601b0-ab4d-4ebf-a55e-bdb1baec3da2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン\アイテム">
+      <UniqueIdentifier>{0de26b1e-56d9-459f-9d38-ae909bef7a74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン\ゲームパッド">
+      <UniqueIdentifier>{c0b2dde8-6bb6-4f11-86e7-b1bb420d24b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン\マップデータ">
+      <UniqueIdentifier>{8d8ca430-bd96-4740-82a0-fce174d9a675}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン\プレイヤー">
+      <UniqueIdentifier>{26b6562b-fe67-4a6b-b694-d4b52898f4e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン\敵">
+      <UniqueIdentifier>{725873a5-f45a-4236-8495-68b4767f1f07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン\アイテム">
+      <UniqueIdentifier>{95e6a841-c38f-468c-8bd6-b1de23718b58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン\ゲームパッド">
+      <UniqueIdentifier>{250beb91-29d1-4f17-a4fb-96318e0dd474}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン\マップデータ">
+      <UniqueIdentifier>{e1c241ff-243f-4874-9351-bf06a9de2db8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\メイン\カメラ">
+      <UniqueIdentifier>{6b6a15c0-42d3-4357-862f-2eb623123e9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\メイン\カメラ">
+      <UniqueIdentifier>{99d06634-8ec2-4c51-8a0e-608f6a11ea84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\scene\エンディングシナリオ">
+      <UniqueIdentifier>{51e3beaa-e2c4-467d-8ad9-e697ba3d5f7b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\scene\エンディングシナリオ">
+      <UniqueIdentifier>{e79a90b0-1de4-4ccd-86dc-c14fa2f9b610}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="source\winmain.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegameUI.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\TiledJson.h">
+      <Filter>TiledJson\ヘッダーファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\TiledTileset.h">
+      <Filter>TiledJson\ヘッダーファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\TiledLayer.h">
+      <Filter>TiledJson\ヘッダーファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\TiledMap.h">
+      <Filter>TiledJson\ヘッダーファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenebase.h">
+      <Filter>ヘッダー ファイル\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegametitle.h">
+      <Filter>ヘッダー ファイル\scene\タイトル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegameclear.h">
+      <Filter>ヘッダー ファイル\scene\ゲームクリア</Filter>
+    </ClInclude>
+    <ClInclude Include="source\gamemain.h">
+      <Filter>ヘッダー ファイル\scene\メイン</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegamemain.h">
+      <Filter>ヘッダー ファイル\scene\メイン</Filter>
+    </ClInclude>
+    <ClInclude Include="source\mydraw.h">
+      <Filter>ヘッダー ファイル\scene\メイン\数学</Filter>
+    </ClInclude>
+    <ClInclude Include="source\mymath.h">
+      <Filter>ヘッダー ファイル\scene\メイン\数学</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegamemenu.h">
+      <Filter>ヘッダー ファイル\scene\メニュー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegamemiddlescenario.h">
+      <Filter>ヘッダー ファイル\scene\中間シナリオ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegameover.h">
+      <Filter>ヘッダー ファイル\scene\ゲームオーバー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegameopeningscenario.h">
+      <Filter>ヘッダー ファイル\scene\オープニングシナリオ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegamestageclear.h">
+      <Filter>ヘッダー ファイル\scene\ステージクリア</Filter>
+    </ClInclude>
+    <ClInclude Include="source\sceneinit.h">
+      <Filter>ヘッダー ファイル\scene\ロゴ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Player.h">
+      <Filter>ヘッダー ファイル\scene\メイン\プレイヤー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Enemy.h">
+      <Filter>ヘッダー ファイル\scene\メイン\敵</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Item.h">
+      <Filter>ヘッダー ファイル\scene\メイン\アイテム</Filter>
+    </ClInclude>
+    <ClInclude Include="source\gamepad.h">
+      <Filter>ヘッダー ファイル\scene\メイン\ゲームパッド</Filter>
+    </ClInclude>
+    <ClInclude Include="source\mapdata.h">
+      <Filter>ヘッダー ファイル\scene\メイン\マップデータ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camera.h">
+      <Filter>ヘッダー ファイル\scene\メイン\カメラ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\scenegameendingscenario.h">
+      <Filter>ヘッダー ファイル\scene\エンディングシナリオ</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="source\winmain.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegameUI.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TiledJson.cpp">
+      <Filter>TiledJson\ソースファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenebase.cpp">
+      <Filter>ソース ファイル\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegametitle.cpp">
+      <Filter>ソース ファイル\scene\タイトル</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegameclear.cpp">
+      <Filter>ソース ファイル\scene\ゲームクリア</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegamemain.cpp">
+      <Filter>ソース ファイル\scene\メイン</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegamemenu.cpp">
+      <Filter>ソース ファイル\scene\メニュー</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegamemiddlescenario.cpp">
+      <Filter>ソース ファイル\scene\中間シナリオ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegameover.cpp">
+      <Filter>ソース ファイル\scene\ゲームオーバー</Filter>
+    </ClCompile>
+    <ClCompile Include="source\gamemain.cpp">
+      <Filter>ソース ファイル\scene\メイン</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegamesopeningscenario.cpp">
+      <Filter>ソース ファイル\scene\オープニングシナリオ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegamestageclear.cpp">
+      <Filter>ソース ファイル\scene\ステージクリア</Filter>
+    </ClCompile>
+    <ClCompile Include="source\mydraw.cpp">
+      <Filter>ソース ファイル\scene\メイン\数学</Filter>
+    </ClCompile>
+    <ClCompile Include="source\mymath.cpp">
+      <Filter>ソース ファイル\scene\メイン\数学</Filter>
+    </ClCompile>
+    <ClCompile Include="source\sceneinit.cpp">
+      <Filter>ソース ファイル\scene\ロゴ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\player.cpp">
+      <Filter>ソース ファイル\scene\メイン\プレイヤー</Filter>
+    </ClCompile>
+    <ClCompile Include="source\enemy.cpp">
+      <Filter>ソース ファイル\scene\メイン\敵</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Item.cpp">
+      <Filter>ソース ファイル\scene\メイン\アイテム</Filter>
+    </ClCompile>
+    <ClCompile Include="source\gamepad.cpp">
+      <Filter>ソース ファイル\scene\メイン\ゲームパッド</Filter>
+    </ClCompile>
+    <ClCompile Include="source\mapdata.cpp">
+      <Filter>ソース ファイル\scene\メイン\マップデータ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\camera.cpp">
+      <Filter>ソース ファイル\scene\メイン\カメラ</Filter>
+    </ClCompile>
+    <ClCompile Include="source\scenegameendingscenario.cpp">
+      <Filter>ソース ファイル\scene\エンディングシナリオ</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

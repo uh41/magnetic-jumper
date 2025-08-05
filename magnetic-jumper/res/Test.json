@@ -1,0 +1,17 @@
+[
+	{
+		"message": "test01",
+		"num": 200,
+		"file": "test.png"
+	},
+	{
+		"message": "test02",
+		"num": 300,
+		"file": "debug.png"
+	},
+	{
+		"message": "あいうえお",
+		"num": -200,
+		"file": "shot.wav"
+	}
+]
